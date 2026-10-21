@@ -1,0 +1,1 @@
+Mirrored from [`wiki/`](https://github.com/jherrodthomas/asimov-v1/blob/main/wiki/README.md) on `main` at `5ed8727`, 2026-10-21. Pages are reviewed by pull request; the wiki is not edited in place. This wiki explains and links; safety claims and evidence live in the [assurance record](https://github.com/jherrodthomas/asimov-v1/blob/main/assurance/README.md).
